@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Overtime | Manual review copy</title>
+<link rel="stylesheet" href="timer.css">
+</head>
+<body>
+<main id="sz-menu">
+<p>SUPPORT REVIEW · MANUAL ONLY</p>
+        <div class="sz-tab-pane active" id="sz-pane-timer">
+          <div class="sz-group">
+            <div class="sz-group-header">OVERDRIVE TIMER</div>
+            <div class="sz-row"><label>SHOW TIMER</label><button class="sz-btn off" id="sz-odShow">OFF</button></div>
+            <div class="sz-row"><label>MOVABLE</label><button class="sz-btn off" id="sz-odMove">OFF</button></div>
+            <div class="sz-row"><label>ALARM</label><button class="sz-btn off" id="sz-odAlarm">OFF</button></div>
+            <div class="sz-row"><label>ALARM AT</label><span class="sz-val" id="sz-odOff-val">10s</span></div>
+            <input class="sz-slider" id="sz-odOff" type="range" min="0" max="30" step="1" value="10">
+          </div>
+        </div>
+<button class="sz-btn" id="start">START / RESTART · 87 s</button>
+<p>Insert · Show or hide settings</p>
+</main>
+  <div id="sz-od-widget">
+    <div class="sz-od-time" id="sz-od-timer">--:--</div>
+  </div>
+<script src="overtime.js"></script>
+</body>
+</html>

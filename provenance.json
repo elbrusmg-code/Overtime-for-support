@@ -1,0 +1,319 @@
+{
+  "kind": "Edited manual timer review sample assembled after the events. Not the original client or proof of historical use.",
+  "timerSource": "Overtime-Manual-Source.zip",
+  "manualStart": true,
+  "automaticPickup": false,
+  "nativeModulesUsedByTimer": false,
+  "referenceOnly": {
+    "source": "Tanki Online1/resources/app.asar and app.asar.unpacked",
+    "archiveSha256": "681B1770DA2D3800EAF33753669D6BF38233F48F318524D95018B2FE1771BFFA",
+    "originalDependencyRange": "^3.3.2",
+    "packages": [
+      "koffi@3.3.2",
+      "@koromix/koffi-win32-x64@3.3.2"
+    ],
+    "note": "Added separately for comparison. The timer does not load these files. The original client also contained gameplay assistance and automatic activation code excluded here."
+  },
+  "files": [
+    {
+      "path": "node_modules/@koromix/koffi-win32-x64/index.js",
+      "sha256": "F9991EC70A0F775487FFADC2461D69EDD1555E3D9BF80DE0BBDD2EEC7D245C49"
+    },
+    {
+      "path": "node_modules/@koromix/koffi-win32-x64/package.json",
+      "sha256": "7239DA61AB4504F6D5FF9815E6B4F9B8AB96E55131DD5E66374BCE7E257B82A5"
+    },
+    {
+      "path": "node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.lib",
+      "sha256": "581078774D824496B8250BF436F47EF80E1694700C83955D9E9475FCFAEBD980"
+    },
+    {
+      "path": "node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.node",
+      "sha256": "DCB3048BBA5CF115AA19172F091CF005F8BE9D39FD42DFB5EA25103318784A44"
+    },
+    {
+      "path": "node_modules/koffi/cnoke.cjs",
+      "sha256": "D5E4C3B53C1166265F3B7A386A0AEC446BB99C41BF58C6C05643D1DCADE12FFD"
+    },
+    {
+      "path": "node_modules/koffi/doc/benchmarks.md",
+      "sha256": "22C01524839803C41120BB8C733580C8C8ED50FC8A91CD97135EE686F653BC49"
+    },
+    {
+      "path": "node_modules/koffi/doc/callbacks.md",
+      "sha256": "F1E3F14A1D84A5B6D6D7D6D3015A9859043F4D3773B932D361BC49F08A240284"
+    },
+    {
+      "path": "node_modules/koffi/doc/composites.md",
+      "sha256": "83D107330187F08088A7E2B1AA98F06585DCF2F0719AAE66A47AF6FB95EDC40D"
+    },
+    {
+      "path": "node_modules/koffi/doc/contribute.md",
+      "sha256": "72CECF31345E1D4E46D564BC4AA5020C5A445968CC2A818B337BF3A1019A4CBE"
+    },
+    {
+      "path": "node_modules/koffi/doc/index.md",
+      "sha256": "8A69E582805FFF52DA9A2149C635895ADE22A494502DE1770A412673431B71A9"
+    },
+    {
+      "path": "node_modules/koffi/doc/load.md",
+      "sha256": "7B9D19A90F00C1CC47537AC65742E577FAD22EC2FD18D400D4485FE4E00022C4"
+    },
+    {
+      "path": "node_modules/koffi/doc/migration.md",
+      "sha256": "3826D5C78A612CD11D0319D7C4E0AFEBDE3C5C67A7848FCB5016FC9C4CCD3333"
+    },
+    {
+      "path": "node_modules/koffi/doc/misc.md",
+      "sha256": "5C67BDE9825E97564AC961B27A45B16C2162924D734D868E4E8065C17C18C445"
+    },
+    {
+      "path": "node_modules/koffi/doc/output.md",
+      "sha256": "78A692BE2E23954AD024345806B2D4937A45113BE6C48CFC2FDD53DC49C32580"
+    },
+    {
+      "path": "node_modules/koffi/doc/pointers.md",
+      "sha256": "628890DEC2CBE8304E006EFFAAEAD83E36D5E6B3695F3B7BF7E8ADD1D26F513C"
+    },
+    {
+      "path": "node_modules/koffi/doc/primitives.md",
+      "sha256": "3B4CAB3721ECD6CAD4CCC0BA251F9EDAE24E3B03BB94AC22234B5C8718A7F346"
+    },
+    {
+      "path": "node_modules/koffi/doc/start.md",
+      "sha256": "95C57729BD5B4477E39A8950FD4F1E6C8121CF5FBA58907D16F2C8D5BDF92B8D"
+    },
+    {
+      "path": "node_modules/koffi/doc/types.md",
+      "sha256": "D8A1ACFCC5F416038F05B6F53A93445E80CBA70755592D6CEAF5B9DF9B3C5440"
+    },
+    {
+      "path": "node_modules/koffi/doc/unions.md",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "node_modules/koffi/doc/values.md",
+      "sha256": "F712DC80674C1711B76EDC64B1A55C06E5003E17B542AFE071BC20CDFED161BA"
+    },
+    {
+      "path": "node_modules/koffi/index.cjs",
+      "sha256": "A200E15EC168D00CB3155794808A98243051C61DD7F6989C23C57EE220C918B9"
+    },
+    {
+      "path": "node_modules/koffi/index.js",
+      "sha256": "34508972D2E18B79FD4A289943568A68BBAF18BADD2E82A25C8DEB1AF27F6225"
+    },
+    {
+      "path": "node_modules/koffi/indirect.cjs",
+      "sha256": "F36C7FD3CAA9C43DA3DB45E1EE272892087B4001B6F575FFFB76DD80574829B1"
+    },
+    {
+      "path": "node_modules/koffi/indirect.js",
+      "sha256": "5C5045C5B5EC2083535EFDFDBD95F5212545CE29A4B7F33A683504A35E5B6A02"
+    },
+    {
+      "path": "node_modules/koffi/lib/native/base/base.hh",
+      "sha256": "1F22266DA67ECDC7FE8479544C0BF85D4E106C932B986AB57E14479F0A439F8B"
+    },
+    {
+      "path": "node_modules/koffi/lib/native/base/unicode.inc",
+      "sha256": "A337B5E53A6C72534FCF093C58D7FBF12F7B1075F068EA83A09C91E34373B5A4"
+    },
+    {
+      "path": "node_modules/koffi/LICENSE.txt",
+      "sha256": "22BCBBBACD739B026A8DC484F62A31484CE4C4E31F3408B60B29B4E41D62B290"
+    },
+    {
+      "path": "node_modules/koffi/package.json",
+      "sha256": "0BC8E453353FF09D846BBD9B49724221BA743FF9B65B8E5BA6A52F49AA5D9488"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/CMakeLists.txt",
+      "sha256": "50D397027621169F878F6EDD1CB72195576C2C33E1769D5534DE69F45000CC5E"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/index.cjs",
+      "sha256": "5E8BF2CE51906244B2B8E8C5C321AFD79C2F8D65C9846A118F845DB96DBB33D0"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/index.js",
+      "sha256": "025B00FBC7F952EEF40C98E4778832108585260BE3611D2175584EFF93D5604B"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/indirect.cjs",
+      "sha256": "CA74165A3A78B02CAB86EDA18147E073A43CA2F7123C5BC0AA575A34150B2377"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/indirect.js",
+      "sha256": "FDA9AE20155CAC5038D5D254670DF48B40B9E828A4BD23A90934EBB2BA7A0947"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/arm32_asm.S",
+      "sha256": "7D47BD0119A1433BFB328D54A5C03D96E4B08917CFC469DB304E8A5C918EC3C5"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/arm64_asm.asm",
+      "sha256": "89C2D933D801B41CD5ADDE2BB0762D98A2BCD96D2E2DCC18F76650A3E0F8D5DB"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/arm64_asm.S",
+      "sha256": "BD2CCEBB85C62ABBF49A351F4B740A660EB2C8B2B1054FA7F9AAFD9C0DB92E61"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/loong64_asm.S",
+      "sha256": "0276681D52B70FEE199EDD73964E7684260027605563CE51C8EB04A8C6400025"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/ppc64_asm.S",
+      "sha256": "B2D8D01143D980A4AB9FF513D22924E9D41553B1903067F78DE0B9BB9BF31570"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/riscv64_asm.S",
+      "sha256": "9294984FCA21EFF02784AFE02B59F31D7DCDE9C3600B68DB1674B7B65174C3D2"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/x64sysv_asm.S",
+      "sha256": "4DAA7EE2445CDD047D582AF8C9079447C85B3D58DB9806FB734EB6A2440EA411"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/x64win_asm.asm",
+      "sha256": "2E3E8014820B352CB0EB775C03996EDCD8438917B0CA43E975CDA3D4F5BFC467"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/x64win_asm.S",
+      "sha256": "CF309CB28046D9656E683DEED3A4E9F5E44266F129593DD154D0C88F822854D3"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/x86_asm.asm",
+      "sha256": "E24A7AE3E2A95BEF4BF6E695653BB6A6931C782F6045D3ACFE5A1E6E18C8B8C5"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/abi/x86_asm.S",
+      "sha256": "D10BF04332429F032A59108C11C14087061C972231F39B7EFCCB35A16689F397"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/call.hh",
+      "sha256": "4492AA7FB78C7D812FE8AD550BB21AB96E579D4DE3C5F223444A73CAD0963246"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/errno.inc",
+      "sha256": "F2FEA4A329FBF7AA7E5A6C52DAACC480D70D782344E37FD7E62019F6B914201A"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/ffi.hh",
+      "sha256": "954D54C134A5A5DEBE9127342E69683B3CEF2E7C3BE25E1C987B02479FBAB74F"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/interp.hh",
+      "sha256": "2E1002DF27774B422B114EC120EF33D64993740B1C7288CBFC78F8073D6C5310"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/parser.hh",
+      "sha256": "CFD9E374884CDC0F60716DE41BBE110D361BC10D0A8539942E37D34C86B525AE"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/primitives.inc",
+      "sha256": "34F524982A6E921A63C6766619B337B6D15F0A5CDEFBF252481DDA4B4369AFDA"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/static.cjs",
+      "sha256": "522A9D98E271B565DE4013910B8C81BB061A34D3460E43FD9A92DAAB8FBADDDC"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/static.js",
+      "sha256": "A2A6EA215E4D5F26D039B48EEE1E7C8CA037935C4FCBA8D0EC2B6E680FA7A976"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/trampolines.cjs",
+      "sha256": "82895E2A78B911B297E7497D9D6033AB87A0AFE64F4904615DACFA318D83ADFA"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/type.hh",
+      "sha256": "1959E022AA9CE03A8DB2E02CCC16D11FAB6590CD8E066B6DFB4FD28B4759520C"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/util.hh",
+      "sha256": "2337C191D18C95F6BFE98DB33B6AC8D6B04B4D0C41BB58ABCF3BB0BF0695ABAD"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/uv.def",
+      "sha256": "4A40DC700DC66214FC1C464DB8C4B78B82845E3B7B4E6103418AC519346CA4D2"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/uv.hh",
+      "sha256": "7C440BF33890AECE980FC66882408AE8F864D391A9E3C77596F000AE84AFCEF5"
+    },
+    {
+      "path": "node_modules/koffi/src/koffi/src/win32.hh",
+      "sha256": "46B0B57A2771E1F2647D49711CA249029DC93E92A17007302A78DD58FE3BD4F2"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-addon-api/LICENSE.md",
+      "sha256": "89024017B88A9F2B763F79B941A4F2DB3B4428EDFCACDC0B23866B2DA633AD0C"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-addon-api/napi-inl.deprecated.h",
+      "sha256": "B66ED1E565E735BBFABCC2F72D466AB7C5414D3EF8851D1AF440B81BE7F2375C"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-addon-api/napi-inl.h",
+      "sha256": "965FE706F18A2ACD7FDE0C7DFD1E450CF2D855D2CEC03D9D75021C1226F10A72"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-addon-api/napi.h",
+      "sha256": "F213CBBE041AF5F4B8021BD88DD000DC99D7DD7F2E06AAC58A2AB8B407FF4A8A"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-addon-api/README.md",
+      "sha256": "9C9FCF38E120933AAC37FE2CBDCB85ABB59ECB1A674ABE944C9B627DFF8539A6"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/def/js_native_api.def",
+      "sha256": "77653A554FBB27F6C5666F4BA05F87D26F0DE72BC3D0439961AC030030C2BE66"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/def/node_api.def",
+      "sha256": "E0D5E3DA0520A42E26B563F6321291081BD15BDD20821D46818E5F47900F77D6"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/include/js_native_api_types.h",
+      "sha256": "21EEBDE05D2EE59D315AC27D4AA82434CA88508A0B2CF5819802A00CA523831D"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/include/js_native_api.h",
+      "sha256": "0953395662EA63697CD7A77A9320D94AA2829F9C9569ABF3A74272B7A2923CE8"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/include/node_api_types.h",
+      "sha256": "A25356630D3058F0A0C8937D9F297E9471E037FDA58C2696D8A505C2BD99CB00"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/include/node_api.h",
+      "sha256": "2D4560831E525B47B060EC8A0864AB73993DF9E20215CE9F0FE7B24CD31AF32A"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/LICENSE",
+      "sha256": "A553508F516031C91F3AF1148D44970CB81BBAE6C4F091BE6835D39CC252238C"
+    },
+    {
+      "path": "node_modules/koffi/vendor/node-api-headers/README.md",
+      "sha256": "63A4E81D19F02B164D51C4721FF3E88C81D410640DE7E1D3520A2C406F0A7D83"
+    },
+    {
+      "path": "overlay.html",
+      "sha256": "4D63274890C07CDA32630E6DE88491CB1A80C29DAB2F77B69FEDD7AEAEE165E3"
+    },
+    {
+      "path": "overtime.js",
+      "sha256": "1C2BAB3A1337937FE566EEE08930342D03450470152F830759A3EF2A3809F89C"
+    },
+    {
+      "path": "package.json",
+      "sha256": "76C8E1C1C6626BC9792EBE1C9482A29375B8E21A38F4EF76F4EF11340FCBA35F"
+    },
+    {
+      "path": "timer.css",
+      "sha256": "7088978244C6E0972AC39D369FA6C926D5B0ABB0A04C6DA5B35D66021ED867AD"
+    }
+  ]
+}

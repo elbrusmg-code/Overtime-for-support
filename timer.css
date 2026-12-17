@@ -1,0 +1,117 @@
+body { margin: 0; background: #10121a; color: white; font: 15px "Segoe UI", sans-serif; }
+#sz-menu { width: min(345px, 88vw); margin: 7vh auto; }
+p { font-size: 13px; color: #adb7ca; letter-spacing: .04em; }
+#sz-od-widget { bottom: 30px; right: 30px; user-select: none; }
+#sz-od-widget.movable { cursor: move !important; }
+            .sz-group {
+                background: rgba(16, 16, 24, 0.75);
+                border: 1px solid rgba(255, 255, 255, 0.08);
+                border-radius: 6px;
+                padding: 14px 18px;
+                margin-bottom: 14px;
+            }
+            .sz-group-header {
+                font-family: 'Orbitron', sans-serif;
+                color: #f1f5f9;
+                font-size: 11.5px;
+                font-weight: 700;
+                letter-spacing: 1.2px;
+                margin-bottom: 12px;
+                padding-bottom: 6px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            }
+
+            .sz-row {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin: 8px 0;
+            }
+            .sz-row label {
+                color: #f8fafc;
+                font-size: 12.5px;
+                font-weight: 600;
+                letter-spacing: 0.6px;
+            }
+            .sz-val {
+                color: #ffffff;
+                font-family: 'Orbitron', monospace;
+                font-size: 12px;
+                font-weight: 700;
+                min-width: 50px;
+                text-align: right;
+                letter-spacing: 0.5px;
+            }
+            .sz-slider {
+                -webkit-appearance: none;
+                width: 100%;
+                height: 3px;
+                background: #252533;
+                outline: none;
+                margin: 5px 0 12px 0;
+                border-radius: 2px;
+            }
+            .sz-slider::-webkit-slider-thumb {
+                -webkit-appearance: none;
+                appearance: none;
+                width: 11px;
+                height: 11px;
+                background: #e60000;
+                cursor: default !important;
+                border-radius: 2px;
+                border: none;
+                box-shadow: 0 0 8px rgba(230, 0, 0, 0.7);
+                transition: background 0.2s, transform 0.1s;
+            }
+            .sz-slider::-webkit-slider-thumb:hover {
+                background: #ff3333;
+                transform: scale(1.25);
+            }
+            .sz-slider::-moz-range-thumb {
+                width: 11px;
+                height: 11px;
+                background: #e60000;
+                cursor: default !important;
+                border-radius: 2px;
+                border: none;
+                box-shadow: 0 0 8px rgba(230, 0, 0, 0.7);
+                transition: background 0.2s, transform 0.1s;
+            }
+            .sz-slider::-moz-range-thumb:hover {
+                background: #ff3333;
+                transform: scale(1.25);
+            }
+            .sz-btn {
+                background: #14141c;
+                border: 1px solid #333344;
+                color: #f1f5f9;
+                font-family: 'Orbitron', sans-serif;
+                font-size: 11px;
+                font-weight: 700;
+                letter-spacing: 1px;
+                padding: 5px 12px;
+                cursor: default !important;
+                border-radius: 3px;
+                min-width: 56px;
+                text-align: center;
+                transition: all 0.2s ease;
+                outline: none;
+            }
+            .sz-btn:hover {
+                border-color: #55556a;
+                color: #ffffff;
+                background: #1c1c27;
+            }
+            .sz-btn.on {
+                background: #240808;
+                border-color: #e60000;
+                color: #ff4d4d;
+                box-shadow: 0 0 10px rgba(230, 0, 0, 0.3);
+            }
+            #sz-od-widget { position:fixed; display:flex; background:rgba(60,60,60,0.6);
+                border-radius:.4em; z-index:999998; justify-content:center; align-items:center;
+                color:#fff; padding:.3em 1.2em; height:2.2em; }
+            #sz-od-widget.movable { cursor: default !important; }
+            .sz-od-time { font-size:1.5em; font-weight:600; }
+            .sz-od-time.od-alert { color:#f44; animation:sz-blink .5s infinite; }
+            @keyframes sz-blink { 0%,100%{opacity:1} 50%{opacity:.3} }

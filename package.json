@@ -1,0 +1,13 @@
+{
+  "name": "overtime-manual-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edited manual timer sample for review. Koffi is bundled for historical reference only.",
+  "dependencies": {},
+  "files": [
+    "overlay.html",
+    "timer.css",
+    "overtime.js",
+    "provenance.json"
+  ]
+}
